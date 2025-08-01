@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "585505752161",
+    "project_id": "chat-system-8cc55",
+    "storage_bucket": "chat-system-8cc55.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:585505752161:android:134066972773451a635620",
+        "android_client_info": {
+          "package_name": "com.example.caht_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpx1iBxRXzfdzqny8fW4sisI2mW1IAGJk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
